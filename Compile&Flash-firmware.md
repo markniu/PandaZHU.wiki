@@ -3,5 +3,5 @@
 
 2. Download [PandaZHU marlin source code](https://github.com/markniu/PandaZHU)
 
-3. 
+3. Opening marlin source code in VScode with Platformio
 ![](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/esp/80644.jpg)
