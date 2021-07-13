@@ -16,20 +16,24 @@ BLTOUCH_Signal |  0
 Heater Bed |  109
 Heater_Hotend0 |  108
 Heater_Hotend1 |   
-Fan0(Hotend0) |  
+Fan0(Hotend0) |  118
 Fan1(model) |  
 Fan2(board) |  
 Fan3 |   
-Bed Thermistor |  
-Hotend0 Thermistor |  
+Bed Thermistor |  39
+Hotend0 Thermistor |  36
 Hotend1 Thermistor |   
 Filament Runout |   
 DHT11 |  
-Beeper |  
-LCD_BTN |  
-LCD_BTN1 |  
-LCD_BTN2 |  
-LCD_RS |  
-LCD_ENABLE |  
-LCD_D4 |  
+Beeper |  129
+LCD_BTN | 32 
+LCD_BTN1 | 33 
+LCD_BTN2 |  25
+LCD_RS |  27
+LCD_ENABLE |  26
+LCD_D4 |  14
+SD_MOSI | 23
+SD_MISO | 19
+SD_SCK | 18
+SDSS | 5
  
