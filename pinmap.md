@@ -114,7 +114,7 @@ SD_DETECT | 2 | |  |
 #define SD_MISO_PIN                           19
 #define SD_SCK_PIN                            18
 #define SDSS                                   5
-//#define USES_SHARED_SPI                           // SPI is shared by SD card with TMC SPI drivers
+#define SD_DETECT_PIN            2
 
 #define BEEPER_PIN                  100+24+5//    PB5
 #define BTN_ENC                     32//   106
