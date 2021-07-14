@@ -1,7 +1,7 @@
 Name |  GPIO  ||Name |  GPIO 
 --- | --- |---| --- | ---  
 X_Endstop | 4 | | Y_Endstop | 35
-Z_Endstop | 21 | | BLTOUCH_Signal |  0
+Z_Endstop | 21 | | SERVO(BLTOUCH PWM) |  0
 X_Step | 101 | | X_Dir | 100
 Y_Step | 103 | | Y_Dir | 102
 Z_Step | 105 | | Z_Dir | 104
@@ -11,8 +11,8 @@ E2_Step | 112 | | E2_Dir | 113
 E3_Step | 110 | | E3_Dir | 111
 E4_Step | 121 | | E4_Dir | 122
 XYZE_ENABLE | 128 | |  |
-Heater Bed |  109 | |  |
-Heater_Hotend0 |  108 | | Heater_Hotend1 |  123 
+Heater Bed |  109 | |  Heater_Hotend0 |  108
+Heater_Hotend1 |  123 || |
 Fan0(model) |  118 | | Fan1(model) | 119 
 Fan2(Hotend0/E0 Auto) | 120 | |   |   
 Bed Thermistor |  36 | | Hotend0 Thermistor |  39
@@ -29,6 +29,12 @@ SD_DETECT | 2 | |  |
  
 ### pins_ESP32.h
 ```c
+#pragma once
+
+/**
+ * Espressif ESP32 (Tensilica Xtensa LX6) pin assignments
+ */
+
 #include "env_validate.h"
 
 #define BOARD_INFO_NAME "Espressif ESP32"
@@ -68,14 +74,31 @@ SD_DETECT | 2 | |  |
 
 #define E0_STEP_PIN                          100+7
 #define E0_DIR_PIN                           100+6
-#define E0_ENABLE_PIN                        100+24+4
+#define E0_ENABLE_PIN                        100+24+5
 //#define E0_CS_PIN                           21
+
+#define E1_STEP_PIN                          100+8+7
+#define E1_DIR_PIN                           100+8+6
+#define E1_ENABLE_PIN                        100+24+5
+
+#define E2_STEP_PIN                          100+8+4
+#define E2_DIR_PIN                           100+8+5
+#define E2_ENABLE_PIN                        100+24+5
+
+#define E3_STEP_PIN                          100+8+2
+#define E3_DIR_PIN                           100+8+3
+#define E3_ENABLE_PIN                        100+24+5
+
+#define E4_STEP_PIN                          100+16+5
+#define E4_DIR_PIN                           100+16+6
+#define E4_ENABLE_PIN                       100+24+5
+
 
 //
 // Temperature Sensors
 //
-#define TEMP_0_PIN                            36  // Analog Input
-#define TEMP_BED_PIN                          39  // Analog Input
+#define TEMP_0_PIN                            39  // Analog Input
+#define TEMP_BED_PIN                          36  // Analog Input
 
 //
 // Heaters / Fans
@@ -102,6 +125,7 @@ SD_DETECT | 2 | |  |
 #define LCD_PINS_RS                     27
 #define LCD_PINS_ENABLE                26
 #define LCD_PINS_D4                     14
+    
     
 ```
 
