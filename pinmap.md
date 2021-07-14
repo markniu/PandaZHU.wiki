@@ -10,18 +10,22 @@ E1_Step | 115 | | E1_Dir | 114
 E2_Step | 112 | | E2_Dir | 113
 E3_Step | 110 | | E3_Dir | 111
 E4_Step | 121 | | E4_Dir | 122
-XYZE_ENABLE | 128 | | Heater Bed |  109
-Heater_Hotend0 |  108 | | Heater_Hotend1 |   
-Fan0(model) |  118 | | Fan1(model) |  
-Fan2(Hotend0/E0 Auto) | 120 | | Fan3 |   
+XYZE_ENABLE | 128 | |  |
+Heater Bed |  109 | |  |
+Heater_Hotend0 |  108 | | Heater_Hotend1 |  123 
+Fan0(model) |  118 | | Fan1(model) | 119 
+Fan2(Hotend0/E0 Auto) | 120 | |   |   
 Bed Thermistor |  36 | | Hotend0 Thermistor |  39
-Hotend1 Thermistor |   | | Filament Runout |   
-DHT11 |   | | Beeper |  129
+Hotend1 Thermistor | 34  | |  |
+Filament Runout |  22 || RGB light|  15
+DHT11 | 13  | |  |   
 LCD_BTN | 32 | | LCD_BTN1 | 33 
 LCD_BTN2 |  25 | | LCD_RS |  27
 LCD_ENABLE |  26 | | LCD_D4 |  14
+Beeper |  129 || |
 SD_MOSI | 23 | | SD_MISO | 19
 SD_SCK | 18 | | SDSS | 5
+SD_DETECT | 2 | |  |
  
 ### pins_ESP32.h
 ```c
