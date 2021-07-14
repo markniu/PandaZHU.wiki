@@ -26,6 +26,7 @@ Beeper |  129 || |
 SD_MOSI | 23 | | SD_MISO | 19
 SD_SCK | 18 | | SDSS | 5
 SD_DETECT | 2 | |  |
+SPEAKER | 25 | |  |
  
 ### pins_ESP32.h
 ```c
