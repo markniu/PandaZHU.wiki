@@ -5,5 +5,5 @@
 
 3. Opening marlin source code in VScode with Platformio
 
-4. Choose the esp32 list and click build and upload as the following image. before upload you need to connect board to your computer with micrusb line.
+4. Choose the esp32 list and click build and upload as the following image. before upload you need to connect board to your computer with micrusb line and make sure there is a sd card in the slot.
 ![](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/esp/80644.jpg)
