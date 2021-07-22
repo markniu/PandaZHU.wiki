@@ -1,4 +1,4 @@
-
+## Install/Compile/Upload
 1. [Install Platformio and Vscode](https://marlinfw.org/docs/basics/install_platformio_vscode.html)
 
 2. Download [PandaZHU marlin source code](https://github.com/markniu/PandaZHU) this code is based on the marlin2.0.8.
@@ -15,3 +15,25 @@ then build again.
 Click to upload as shown below. 
 
 ![](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/esp/80644.jpg)
+
+## LCD Configure
+
+In the Configuration.h, 
+
+If you use [PandaLCD touch screen](https://github.com/markniu/Panda_LCD800480D),please uncomment the line
+
+`#define DGUS_LCD_UI_FYSETC`
+
+For [MKS-H43 touch screen](https://github.com/makerbase-mks/MKS-H43),please uncomment the line
+
+`#define DGUS_LCD_UI_MKS`
+
+by the way,the PandaLCD and MKS-H43 use the same hardware core,so you can flash the MKS-H43 UI file into PandaLCD.
+
+For LCD12864 that is commonly used in the creality printers like ender3/5,CR10... , please uncomment the line 
+
+`#define REPRAP_DISCOUNT_FULL_GRAPHIC_SMART_CONTROLLER`
+
+
+
+
