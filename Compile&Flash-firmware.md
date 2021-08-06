@@ -34,7 +34,7 @@ For LCD12864 that is commonly used in the creality printers like ender3/5,CR10..
 
 `#define REPRAP_DISCOUNT_FULL_GRAPHIC_SMART_CONTROLLER`
 
-## How to Set default WiFi?
+## How to set default WiFi?
 you can goto (https://github.com/luc-github/ESP3DLib) for more about ESP3D.
 
 from the Configuration_adv.h we can know the default wifi SSID and password can be changed in the Configuration_Secure.h
