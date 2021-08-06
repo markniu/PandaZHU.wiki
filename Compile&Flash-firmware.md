@@ -34,6 +34,39 @@ For LCD12864 that is commonly used in the creality printers like ender3/5,CR10..
 
 `#define REPRAP_DISCOUNT_FULL_GRAPHIC_SMART_CONTROLLER`
 
+## How to Set default WiFi?
+you can goto (https://github.com/luc-github/ESP3DLib) for more about ESP3D.
 
+from the Configuration_adv.h we can know the default wifi SSID and password can be changed in the Configuration_Secure.h
+
+```
+/**
+   * To set a default WiFi SSID / Password, create a file called Configuration_Secure.h with
+   * the following defines, customized for your network. This specific file is excluded via
+   * .gitignore to prevent it from accidentally leaking to the public.
+   *
+   *   #define WIFI_SSID "WiFi SSID"
+   *   #define WIFI_PWD  "WiFi Password"
+   */
+
+
+  #include "Configuration_Secure.h" // External file with WiFi SSID / Password
+```
+ other default Configuration   
+      
+AP:MARLIN_ESP    
+PW:12345678   
+Authentification: WPA     
+Mode: g (n is not supported by AP, just by STA)    
+channel: 1         
+IP: 192.168.0.1   
+Mask: 255.255.255.0   
+GW:192.168.0.1    
+Web port:80 
+the websocket is web port + 1 => 80+1 : 81  
+User: admin   
+Password: admin   
+User:user   
+Password: user  
 
 
