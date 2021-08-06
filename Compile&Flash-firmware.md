@@ -11,7 +11,7 @@
 
 then build again.
 
-5. Connect pandaZHU board to your computer with a micrusb line, make sure there is a SD card in the slot and no serial/uart touch screen connected.
+5. Flash firmware with microUSB: Connect pandaZHU board to your computer with a microusb line, make sure there is a SD card in the slot(use the sd card detection pin as flash firmware mode) and no serial/uart touch screen connected.
 Click to upload as shown below. 
 
 ![](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/esp/80644.jpg)
