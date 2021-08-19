@@ -20,6 +20,10 @@ FAQ: try several times but still can not download firmware,and there are some er
 
  the software driver of CH340 run on PC may not pull download the GPIO0 by the USB line. From the page 10 of [ESP32](https://atta.szlcsc.com/upload/public/pdf/source/20210719/C82899_2D52724B6FAFABC419BCF308C5944296.pdf),we can know the GPIO0 should pull-down while in Download Boot mode. you can connect the GPIO0(PWM pin of the BLTOUCH) to the GND pin with one wire.and then download again.after that disconnect the GPIO0.
 
+6.Upload firmware OTA(Over the air)
+another easy way is upload firmware OTA just from the wifi not the usb.
+![](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/esp/uploadfirmwre.jpg)
+
 ## LCD Configure
 
 In the Configuration.h, 
