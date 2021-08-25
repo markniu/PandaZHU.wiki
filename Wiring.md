@@ -1,5 +1,8 @@
 
 
+Config drivers tmc2209: 
+* plug in the MS0 and MS1 jumppers
+* do not plug in the diag pin of the driver
 
 
 ## 2. connect to LCD128*64:
