@@ -4,14 +4,14 @@
 2. Download [PandaZHU marlin source code](https://github.com/markniu/PandaZHU) this code is based on the marlin2.0.8.
 
 3. Opening marlin source code in VScode with Platformio
-
-4. Choose the esp32 list and click build,download [esp32-hal-uart.c](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/esp/esp32-hal-uart.c) and replace the esp32-hal-uart.c in your computer path, 
+4. Make sure the board name `MOTHERBOARD `in the Configuration.h is `BOARD_PANDA_ZHU` or `BOARD_PANDA_M4`
+5. Choose the PANDA_ZHU or PANDA_M4 list and click build,download [esp32-hal-uart.c](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/esp/esp32-hal-uart.c) and replace the esp32-hal-uart.c in your computer path, 
 
    `%HOMEPATH%\.platformio\packages\framework-arduinoespressif32@3.10004.210126\cores\esp32`
 
 **or else the esp32 will reboot all the time**. then build again.
 
-5. Flash firmware with microUSB: Connect pandaZHU board to your computer with a microusb line,install [CH340G USB driver](http://www.cazda.com/en/ch340-340g-341-type-chip-drivers/) , make sure there is a SD card in the slot(use the sd card detection pin(GPIO2) as firmware Download boot mode) and no serial/uart touch screen connected.
+6. Flash firmware with microUSB: Connect pandaZHU or pandaM4 board to your computer with a microusb line,install [CH340G USB driver](http://www.cazda.com/en/ch340-340g-341-type-chip-drivers/) , make sure there is a SD card in the slot(use the sd card detection pin(GPIO2) as firmware Download boot mode) and no serial/uart touch screen connected.
 Click to upload as shown below. 
 
 ![](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/esp/80644.jpg)
@@ -20,7 +20,7 @@ FAQ: try several times but still can not download firmware,and there are some er
 
  the software driver of CH340 run on PC may not pull download the GPIO0 by the USB line. From the page 10 of [ESP32](https://atta.szlcsc.com/upload/public/pdf/source/20210719/C82899_2D52724B6FAFABC419BCF308C5944296.pdf),we can know the GPIO0 should pull-down while in Download Boot mode. you can connect the GPIO0(PWM pin of the BLTOUCH) to the GND pin with one wire.and then download again.after that disconnect the GPIO0.
 
-### 6. Upload firmware OTA(Over the air)
+### 7. Upload firmware OTA(Over the air)
 
 another easy way is upload firmware OTA, from the wifi not the usb.
 
