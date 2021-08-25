@@ -26,7 +26,7 @@ another easy way is upload firmware OTA, from the wifi not the usb.
 
 ![](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/esp/uploadfirmwre.jpg)
 
-the firmware.bin you builded is normally in the folder Marlin-2.0.x\.pio\build\PANDA_ZHU or Marlin-2.0.x\.pio\build\PANDA_M4
+the firmware.bin you builded is normally in the folder `Marlin-2.0.x\.pio\build\PANDA_ZHU` or `Marlin-2.0.x\.pio\build\PANDA_M4`
 
 ## LCD Configure
 
