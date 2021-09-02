@@ -5,15 +5,19 @@
 
 3. Opening marlin source code in VScode with Platformio
 4. Make sure the board name `MOTHERBOARD `in the Configuration.h is `BOARD_PANDA_ZHU` or `BOARD_PANDA_M4`
-5. Choose the PANDA_ZHU or PANDA_M4 list and click build,download [esp32-hal-uart.c](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/esp/esp32-hal-uart.c) and replace the esp32-hal-uart.c in your computer path, 
+5. Choose the PANDA_ZHU or PANDA_M4 list and click build, then download [esp32-hal-uart.c](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/esp/esp32-hal-uart.c) and replace the esp32-hal-uart.c in your computer path, 
 
    `%HOMEPATH%\.platformio\packages\framework-arduinoespressif32@3.10004.210126\cores\esp32`
 
-or else the esp32 will reboot all the time. then build again.
+or else the esp32 will reboot all the time. if the folder is not exist,please try  `%HOMEPATH%\.platformio\packages\framework-arduinoespressif32\cores\esp32`
 
 Download [WebServer.h](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/esp/WebServer.h) and replace the WebServer.h in your computer path,
 
 `%HOMEPATH%\.platformio\packages\framework-arduinoespressif32@3.10004.210126\libraries\WebServer\src`
+
+if the folder is not exist,please try `%HOMEPATH%\.platformio\packages\framework-arduinoespressif32\libraries\WebServer\src`
+
+then build again.
 
 6. Flash firmware with microUSB: Connect pandaZHU or pandaM4 board to your computer with a microusb line,install [CH340G USB driver](http://www.cazda.com/en/ch340-340g-341-type-chip-drivers/) , make sure there is a SD card in the slot(use the sd card detection pin(GPIO2) as firmware Download boot mode) and no serial/uart touch screen connected.
 Click to upload as shown below. 
