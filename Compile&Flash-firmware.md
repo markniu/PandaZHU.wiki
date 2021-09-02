@@ -9,7 +9,11 @@
 
    `%HOMEPATH%\.platformio\packages\framework-arduinoespressif32@3.10004.210126\cores\esp32`
 
-**or else the esp32 will reboot all the time**. then build again.
+or else the esp32 will reboot all the time. then build again.
+
+Download [WebServer.h](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/esp/WebServer.h) and replace the WebServer.h in your computer path,
+
+`%HOMEPATH%\.platformio\packages\framework-arduinoespressif32@3.10004.210126\libraries\WebServer\src`
 
 6. Flash firmware with microUSB: Connect pandaZHU or pandaM4 board to your computer with a microusb line,install [CH340G USB driver](http://www.cazda.com/en/ch340-340g-341-type-chip-drivers/) , make sure there is a SD card in the slot(use the sd card detection pin(GPIO2) as firmware Download boot mode) and no serial/uart touch screen connected.
 Click to upload as shown below. 
