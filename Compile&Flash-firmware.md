@@ -5,13 +5,13 @@
 
 3. Opening marlin source code in VScode with Platformio
 4. Make sure the board name `MOTHERBOARD `in the Configuration.h is `BOARD_PANDA_ZHU` or `BOARD_PANDA_M4`
-5. Choose the PANDA_ZHU or PANDA_M4 list and click build, then download [esp32-hal-uart.c](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/esp/esp32-hal-uart.c) and replace the esp32-hal-uart.c in your computer path, 
+5. Choose the PANDA_ZHU or PANDA_M4 list and click build, then download [esp32-hal-uart.c](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/esp/esp32-hal-uart.c) and replace the esp32-hal-uart.c in the following path of your computer, 
 
    `%HOMEPATH%\.platformio\packages\framework-arduinoespressif32@3.10004.210126\cores\esp32`
 
 or else the esp32 will reboot all the time. if the folder is not exist,please try  `%HOMEPATH%\.platformio\packages\framework-arduinoespressif32\cores\esp32`
 
-Download [WebServer.h](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/esp/WebServer.h) and replace the WebServer.h in your computer path,
+Download [WebServer.h](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/esp/WebServer.h) and replace the WebServer.h in the following path of your computer,
 
 `%HOMEPATH%\.platformio\packages\framework-arduinoespressif32@3.10004.210126\libraries\WebServer\src`
 
