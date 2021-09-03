@@ -24,13 +24,15 @@ Click to upload as shown below.
 
 ![](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/esp/80644.jpg)
 
-FAQ 1: try several times but still can not download firmware,and there are some errors of timeout message in the log?
+ **FAQ 1**: try several times but still can not download firmware,and there are some errors of timeout message in the log?
 
- the software driver of CH340 run on PC may not pull download the GPIO0 by the USB line. From the page 10 of [ESP32](https://atta.szlcsc.com/upload/public/pdf/source/20210719/C82899_2D52724B6FAFABC419BCF308C5944296.pdf),we can know the GPIO0 should pull-down while in Download Boot mode. you can connect the GPIO0(PWM pin of the BLTOUCH) to the GND pin with one wire.and then download again.after that disconnect the GPIO0.
+ * the software driver of CH340 run on PC may not pull download the GPIO0 by the USB line. From the page 10 of [ESP32](https://atta.szlcsc.com/upload/public/pdf/source/20210719/C82899_2D52724B6FAFABC419BCF308C5944296.pdf),we can know the GPIO0 should pull-down while in Download Boot mode. you can connect the GPIO0(PWM pin of the BLTOUCH) to the GND pin with one wire.and then download again.after that disconnect the GPIO0.
 
-FAQ 2:after download firmware successful,but there is board is not boot.
+ * Do not forget to power the board with external power supply,the 5v from the USB can not power the board.
 
-  unplug the usb and try again.
+**FAQ 2**:download firmware successful,but the board is not boot.
+
+  * unplug the usb and try again.
 
 ### 7. Upload firmware OTA(Over the air)
 
