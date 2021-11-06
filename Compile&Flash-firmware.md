@@ -17,7 +17,7 @@ Download [WebServer.h](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/e
 
 if the folder is not exist,please try `%HOMEPATH%\.platformio\packages\framework-arduinoespressif32\libraries\WebServer\src`
 
-then build again.
+then clean, build again.
 
 6. Flash firmware with microUSB: Connect pandaZHU or pandaM4 board to your computer with a microusb line,install [CH340G USB driver](http://www.cazda.com/en/ch340-340g-341-type-chip-drivers/) , make sure there is a SD card in the slot(use the sd card detection pin(GPIO2) as firmware Download boot mode) and no serial/uart touch screen connected.
 Click to upload as shown below. 
