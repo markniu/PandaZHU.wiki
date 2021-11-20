@@ -30,9 +30,12 @@ Click to upload as shown below.
 
  * Do not forget to power the board with external power supply,the 5v from the USB can not power the board.
 
+
 **FAQ 2**:download firmware successful,but the board is not boot.
 
   * unplug the usb and try again.
+
+  * Insert a SD card.
 
 ### 7. Upload firmware OTA(Over the air)
 
