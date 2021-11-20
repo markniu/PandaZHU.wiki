@@ -95,9 +95,9 @@ Password: user
  * Do not forget to power the board with external power supply,the 5v from the USB can not power the board.
 
 
-**FAQ 2**:download firmware successful,but the board is not boot.
+**FAQ 2**:download firmware successful,but the board is not boot while connect to PC with usb line.
 
-  * unplug the usb and try again.
+  * replug the usb line and try again.
 
   * Insert a SD card.
 
