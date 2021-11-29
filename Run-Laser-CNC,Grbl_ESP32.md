@@ -11,11 +11,9 @@
 
 5. Flash firmware with microUSB: Connect pandaZHU or pandaM4 board to your computer with a microusb line,install [CH340G USB driver](http://www.cazda.com/en/ch340-340g-341-type-chip-drivers/) , make sure there is a SD card in the slot(use the sd card detection pin(GPIO2) as firmware Download boot mode) and no serial/uart touch screen connected.Then Click to upload.
 
-
 ## Wiring
 
 <img    src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/esp/laser.jpg"/> 
-
 
 ## Laser cut with PC
 
