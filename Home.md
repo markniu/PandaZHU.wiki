@@ -4,3 +4,5 @@
 2. [PinMap](https://github.com/markniu/PandaZHU/wiki/pinmap)
 
 3. [Wiring](https://github.com/markniu/PandaZHU/wiki/Wiring)
+
+4. [Run-Laser-CNC,Grbl_ESP32](https://github.com/markniu/PandaZHU/wiki/Run-Laser-CNC,Grbl_ESP32)
