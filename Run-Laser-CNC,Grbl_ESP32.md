@@ -1,4 +1,4 @@
-<img  width="500" src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/esp/laser1.jpg"/> 
+<img  src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/esp/laser1.jpg"/> 
 
 ## Install Grbl firmware
 1. [Install Platformio and Vscode](https://marlinfw.org/docs/basics/install_platformio_vscode.html)
@@ -14,7 +14,7 @@
 
 ## Wiring
 
-<img  width="1024"  src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/esp/laser.jpg"/> 
+<img    src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/esp/laser.jpg"/> 
 
 
 ## Laser cut with PC
@@ -27,7 +27,7 @@
 
 4. Click Run button
 
-<img  width="500"  src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/esp/63111.jpg"/> 
+<img     src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/esp/63111.jpg"/> 
 
 
 
