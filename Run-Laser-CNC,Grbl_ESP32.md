@@ -15,3 +15,22 @@
 
 <img  width="1024"  src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/esp/laser.jpg"/> 
 
+
+## Laser cut with PC
+
+1. Download and install LaserGBL from https://lasergrbl.com/ 
+
+2. Connect to board
+
+3. Open and choose one picture which you want to cut
+
+4. Click Run button
+
+<img  width="500"  src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/esp/63111.jpg"/> 
+
+
+
+
+
+
+
