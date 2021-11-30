@@ -37,7 +37,7 @@ the default are
 
 1. Download and install LaserGBL from https://lasergrbl.com/ 
 
-2. Connect to board
+2. Connect to board with one usb line
 
 3. Open and choose one picture which you want to cut
 
