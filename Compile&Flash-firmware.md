@@ -26,7 +26,7 @@ Click to upload as shown below.
 
 
 
-### 7. Upload firmware OTA(Over the air)
+### 7. Upload firmware OTA Over the air (Recommend)
 
 another easy way is upload firmware OTA, from the wifi not the usb.
 
