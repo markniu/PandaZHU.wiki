@@ -40,7 +40,7 @@ In the Configuration.h,
 
 If you use [PandaLCD touch screen](https://github.com/markniu/Panda_LCD800480D),please uncomment the line
 
-`#define DGUS_LCD_UI_FYSETC`
+`#define DGUS_LCD_UI_FYSETC`  of course you need to disable other LCD like comment the `REPRAP_DISCOUNT_FULL_GRAPHIC_SMART_CONTROLLER`
 
 For [MKS-H43 touch screen](https://github.com/makerbase-mks/MKS-H43),please uncomment the line
 
