@@ -5,4 +5,66 @@
 
 * ## Attaching the TMC2209 to raspberrypi UART
  Plug in jumppers on the driver MS1 MS2 MS3 in different orders to set as different address.
-![tmc2209](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/526105252.jpg) 
+
+![tmc220](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/526105252.jpg) 
+
+* ## Configure TMC2209 for Marlin2.0.x
+1.Configure the address setting is in the Configuration_adv.h
+```c
+   /**
+   * Four TMC2209 drivers can use the same HW/SW serial port with hardware configured addresses.
+   * Set the address using jumpers on pins MS1 and MS2.
+   * Address | MS1  | MS2
+   *       0 | LOW  | LOW
+   *       1 | HIGH | LOW
+   *       2 | LOW  | HIGH
+   *       3 | HIGH | HIGH
+   *
+   * Set *_SERIAL_TX_PIN and *_SERIAL_RX_PIN to match for all drivers
+   * on the same serial port, either here or in your board's pins file.
+   */
+  #define  X_SLAVE_ADDRESS 0
+  #define  Y_SLAVE_ADDRESS 1
+  #define  Z_SLAVE_ADDRESS 2
+  //#define X2_SLAVE_ADDRESS 0
+  //#define Y2_SLAVE_ADDRESS 0
+  //#define Z2_SLAVE_ADDRESS 0
+  //#define Z3_SLAVE_ADDRESS 0
+  //#define Z4_SLAVE_ADDRESS 0
+  #define E0_SLAVE_ADDRESS 3
+  //#define E1_SLAVE_ADDRESS 0
+  //#define E2_SLAVE_ADDRESS 0
+  //#define E3_SLAVE_ADDRESS 0
+
+```
+
+2. Edit the "Configuration.h", enable the sensorless homing and X/Y driver type is TMC2209.
+
+before:
+```c
+#define X_DRIVER_TYPE  A4988 
+#define Y_DRIVER_TYPE  A4988 
+```
+after:
+```c
+#define X_DRIVER_TYPE  TMC2209  
+#define Y_DRIVER_TYPE  TMC2209 
+```
+3. make sure the baudrate to 115200
+
+```c
+#define BAUDRATE 115200
+```
+4. Open the sensorless homing in Configuration_adv.h
+
+before:
+```c
+//#define SENSORLESS_HOMING // StallGuard capable drivers only
+
+```
+after:
+```c
+#define SENSORLESS_HOMING // StallGuard capable drivers only
+
+```
+
