@@ -68,3 +68,15 @@ after:
 
 ```
 
+## FAQ：
+```c
+Testing X connection... Error: All LOW
+Recv: Testing Y connection... Error: All LOW
+Recv: Testing Z connection... Error: All LOW
+Recv: Testing E connection... Error: All LOW
+```
+The reason of this TMC Error message is that with write only access to TMC, and there is no RXD connection in the hardware. So that's normal.
+
+### Have fun!
+
+[sensorless homing video](https://youtu.be/tdydrs8dMhk)
