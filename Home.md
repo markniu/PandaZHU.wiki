@@ -6,3 +6,5 @@
 3. [Wiring](https://github.com/markniu/PandaZHU/wiki/Wiring)
 
 4. [Run-Laser-CNC,Grbl_ESP32](https://github.com/markniu/PandaZHU/wiki/Run-Laser-CNC,Grbl_ESP32)
+
+5. [TMC2209 Uart mode,Sensorless Homing](https://github.com/markniu/PandaZHU/wiki/TMC2209-Uart-mode_Sensorless-Homing)
