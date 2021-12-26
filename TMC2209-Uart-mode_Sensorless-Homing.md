@@ -8,6 +8,7 @@
 
 ![tmc220](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/526105252.jpg) 
 
+![tmc220](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/esp/uartmode.jpg) 
 * ## Configure TMC2209 for Marlin2.0.x
 1.Configure the address setting is in the Configuration_adv.h
 ```c
