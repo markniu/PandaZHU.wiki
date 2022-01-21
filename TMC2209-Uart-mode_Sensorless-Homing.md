@@ -3,7 +3,7 @@
 
  [TMC2209 datasheet](https://www.trinamic.com/fileadmin/assets/Products/ICs_Documents/TMC2209_Datasheet_V103.pdf) 
 
-* ## Attaching the TMC2209 to raspberrypi UART
+* ## Hardware configure
  Plug in jumppers on the driver MS1 MS2 MS3 in different orders to set as different address as shown picture below.
 
 ![tmc220](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/526105252.jpg) 
