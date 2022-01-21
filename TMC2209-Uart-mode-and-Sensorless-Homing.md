@@ -1,15 +1,18 @@
-* ## Wiring 
+
+## Uart mode
+
+ ### Wiring 
  [MKS/Two tree TMC2209 driver](https://github.com/makerbase-mks/MKS-StepStick-Driver/tree/master/MKS%20TMC2209/MKS%20TMC2209%20V2.0_001)
 
  [TMC2209 datasheet](https://www.trinamic.com/fileadmin/assets/Products/ICs_Documents/TMC2209_Datasheet_V103.pdf) 
 
-* ## Hardware configure
+ ### Hardware configure
  Plug in jumppers on the driver MS1 MS2 MS3 in different orders to set as different address as shown picture below.
 
 ![tmc220](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/526105252.jpg) 
 
 ![tmc220](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/esp/uartmode.jpg) 
-* ## Configure Marlin for TMC2209  
+ ### Configure Marlin for TMC2209  
 1.Configure the address setting is in the Configuration_adv.h
 ```c
    /**
@@ -56,7 +59,8 @@ after:
 ```c
 #define BAUDRATE 115200
 ```
-4. Open the sensorless homing in Configuration_adv.h
+## Sensorless Homing
+4. if you want run in Sensorless Homing, please enable it in Configuration_adv.h
 
 before:
 ```c
@@ -69,7 +73,7 @@ after:
 
 ```
 
-## FAQ：
+### FAQ：
 ```c
 Testing X connection... Error: All LOW
 Recv: Testing Y connection... Error: All LOW
