@@ -60,7 +60,7 @@ after:
 #define BAUDRATE 115200
 ```
 ## Sensorless Homing
-4. if you want run in Sensorless Homing, please enable it in Configuration_adv.h
+4. and then if you want run in Sensorless Homing, please enable it in Configuration_adv.h
 
 before:
 ```c
