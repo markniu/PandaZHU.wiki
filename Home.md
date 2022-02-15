@@ -10,3 +10,5 @@
 5. [TMC2209 Uart mode,Sensorless Homing](https://github.com/markniu/PandaZHU/wiki/TMC2209-Uart-mode_Sensorless-Homing)
 
 6. [How to wire BLtouch](https://github.com/markniu/PandaZHU/wiki/How-to-wire-BLtouch)
+
+7. [Install ESP32_Grbl and Marlin at the same time](https://github.com/markniu/PandaZHU/wiki/Install-ESP32_Grbl-and-Marlin-firmware-at-the-same-time)
