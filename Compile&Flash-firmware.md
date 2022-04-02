@@ -29,6 +29,7 @@ Click to upload as shown below.
 ### 7. Upload firmware OTA Over the air (Recommend)
 
 there is a Webserver program running on ESP32,so you can upload the firmware OTA from wifi.
+
 after booting the esp32 will try to connect to a default SSID first,if it can not connect,it will switch to AP mode(Access Point),so you can scan and find a new wifi server named "MARLIN_ESP",connect to it,then open browser,type in 192.168.0.1, like the picture shown below.
 
 ![image](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/esp/uploadfirmwre.jpg)
