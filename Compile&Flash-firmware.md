@@ -103,3 +103,14 @@ Password: user
 
   * Insert a SD card.
 
+**FAQ 3**: Compile error: `ESP3DLib / src / espcom.cpp: 31: 26: fatal error: U8glib-HAL.h: No such file or directory `
+
+  *  we can fixed it by disable 2 lines in the  .pio\libdeps\PANDA_M4\ESP3DLib\src\espcom.cpp or .pio\libdeps\PANDA_ZHU\ESP3DLib\src\espcom.cpp
+    
+1) `#include <U8glib-HAL.h>  ` to  `//#include <U8glib-HAL.h>`
+
+2) `SERIAL_ECHOLNPGM("", data);`  to `//SERIAL_ECHOLNPGM("", data);`
+
+or see this https://www.facebook.com/groups/380795976169477/posts/1092728734976194/?comment_id=1093060584943009&reply_comment_id=1093176881598046
+
+
