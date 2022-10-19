@@ -1,11 +1,13 @@
 ## Install/Compile/Upload
-1. [Install Platformio and Vscode](https://marlinfw.org/docs/basics/install_platformio_vscode.html)
+### 1. [Install Platformio and Vscode](https://marlinfw.org/docs/basics/install_platformio_vscode.html)
 
-2. Download [PandaZHU marlin source code](https://github.com/markniu/PandaZHU) this code is based on the marlin2.0.8.
+### 2. Download [PandaZHU marlin source code](https://github.com/markniu/PandaZHU) this code is based on the marlin2.0.8.
 
-3. Opening marlin source code in VScode with Platformio
-4. Make sure the board name `MOTHERBOARD `in the Configuration.h is `BOARD_PANDA_ZHU` or `BOARD_PANDA_M4`
-5. Choose the PANDA_ZHU or PANDA_M4 list and click build, then download [esp32-hal-uart.c](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/esp/esp32-hal-uart.c) and replace the esp32-hal-uart.c in the following path of your computer, 
+### 3. Opening marlin source code in VScode with Platformio
+
+### 4. Make sure the board name `MOTHERBOARD `in the Configuration.h is `BOARD_PANDA_ZHU` or `BOARD_PANDA_M4`
+
+### 5. Choose the PANDA_ZHU or PANDA_M4 list and click build, then download [esp32-hal-uart.c](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/esp/esp32-hal-uart.c) and replace the esp32-hal-uart.c in the following path of your computer, 
 
    `%HOMEPATH%\.platformio\packages\framework-arduinoespressif32@3.10004.210126\cores\esp32`
 
@@ -19,14 +21,16 @@ if the folder is not exist,please try `%HOMEPATH%\.platformio\packages\framework
 
 then clean, build again.
 
-6. Flash firmware with microUSB: Connect pandaZHU or pandaM4 board to your computer with a microusb line,install [CH340G USB driver](http://www.cazda.com/en/ch340-340g-341-type-chip-drivers/) , make sure there is a SD card in the slot(use the sd card detection pin(GPIO2) as firmware Download boot mode) and no serial/uart touch screen connected.
+### 6. Flash firmware with microUSB 
+
+ Connect pandaZHU or pandaM4 board to your computer with a microusb line,install [CH340G USB driver](http://www.cazda.com/en/ch340-340g-341-type-chip-drivers/) , make sure there is a SD card in the slot(use the sd card detection pin(GPIO2) as firmware Download boot mode) and no serial/uart touch screen connected.
 Click to upload as shown below. 
 
 ![image](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/esp/80644.jpg)
 
 
 
-### 7. Upload firmware OTA Over the air (Recommend)
+### 7. Upload firmware OTA Over the air (optional)
 
 there is a Webserver program running on ESP32,so you can upload the firmware OTA from wifi.
 
